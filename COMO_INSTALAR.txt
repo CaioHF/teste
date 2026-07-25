@@ -1,0 +1,38 @@
+====================================================================
+📱 GUIA DE INSTALAÇÃO DO APLICATIVO TIKTOK NO CELULAR
+====================================================================
+
+Para ter a experiência completa e instalar o site no celular com 
+o nome "TikTok" e o ícone oficial como se fosse o aplicativo real,
+siga os passos simples abaixo dependendo do seu aparelho:
+
+--------------------------------------------------------------------
+📲 1. NO CELULAR ANDROID (Google Chrome / Edge)
+--------------------------------------------------------------------
+1. Abra o navegador Google Chrome no seu celular.
+2. Acesse o endereço do site (Ex: http://<SEU-IP-LOCAL>:8080 ou o link onde o site está hospedado).
+3. No topo da página, um banner vermelho "Baixar / Instalar" poderá aparecer. Se aparecer, basta clicar nele!
+4. Caso o banner não apareça:
+   - Toque nos três pontinhos (⋮) no canto superior direito do Chrome.
+   - Selecione a opção "Adicionar à Tela inicial" ou "Instalar aplicativo".
+   - Confirme clicando em "Instalar".
+5. Pronto! O ícone preto com a nota musical do TikTok aparecerá na tela inicial do seu celular com o nome "TikTok".
+
+--------------------------------------------------------------------
+🍎 2. NO IPHONE / IPAD (Safari)
+--------------------------------------------------------------------
+1. Abra o navegador Safari no seu iPhone.
+2. Acesse o endereço do site.
+3. Na barra inferior do Safari, toque no ícone de "Compartilhar" (o quadrado com uma seta apontando para cima 📤).
+4. Role as opções para baixo e selecione "Adicionar à Tela de Início" (Add to Home Screen).
+5. O nome padrão já estará como "TikTok". Basta tocar em "Adicionar" no canto superior direito.
+6. O aplicativo TikTok estará pronto para ser aberto direto da tela inicial!
+
+--------------------------------------------------------------------
+💻 3. NO COMPUTADOR (Chrome / Edge)
+--------------------------------------------------------------------
+1. Acesse o site pelo Google Chrome ou Microsoft Edge no computador.
+2. Na barra de endereço (onde digita o site), clique no ícone de computador/instalação no canto direito da barra ou no banner.
+3. Clique em "Instalar". Ele abrirá como uma janela própria de aplicativo!
+
+====================================================================
